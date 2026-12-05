@@ -1,5 +1,6 @@
 # AEGIS - LLM Gateway & Inference Orchestration System
 
+
 **Advanced Engine for Generative Inference & Scheduling**
 
 A production-grade LLM inference gateway and orchestration system built in Rust. AEGIS provides multi-backend inference routing, distributed KV-cache management with Raft consensus, cryptographic audit trails, and enterprise security - all with zero-cost abstractions and no garbage collector pauses.
